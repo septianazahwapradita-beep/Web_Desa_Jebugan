@@ -1,0 +1,457 @@
+/* =========================
+   ROOT VARIABLES
+========================= */
+:root{
+    --primary: #6b705c;
+    --secondary: #a5a58d;
+    --dark: #2f2f2f;
+    --light: #f6f6f6;
+    --accent: #cb997e;
+    --white: #ffffff;
+}
+
+/* =========================
+   RESET
+========================= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* =========================
+   BODY
+========================= */
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background: white;
+    color: black;
+    line-height: 1.7;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header{
+    background: rgb(127, 133, 74);
+    color: white;
+}
+
+/* BARIS ATAS: logo + nama */
+.header-top{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 20px;
+}
+
+.header-logo{
+    width: 60px;
+    height: 60px;
+    max-width: 60px;
+    max-height: 60px;
+    object-fit: contain;
+}
+
+.header-text h1{
+    font-size: 24px;
+    color: white;
+    margin: 0;
+}
+
+.header-text p{
+    font-size: 13px;
+    color: white;
+    margin: 0;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.header-nav{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 8px 20px;
+    background: rgb(90, 95, 50);
+    position: relative;
+}
+
+/* MENU DESKTOP */
+.nav-menu{
+    display: flex;
+    gap: 20px;
+}
+
+.nav-menu a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover{
+    color: rgb(230,230,230);
+}
+
+/* TOMBOL HAMBURGER */
+.hamburger{
+    display: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* =========================
+   MAIN
+========================= */
+main{
+    padding: 30px;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero{
+    height: 55vh;
+    background-image: url("gambar/foto2.jpeg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.hero::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.hero-overlay{
+    position: relative;
+    color: white;
+    text-align: center;
+    z-index: 2;
+}
+
+.hero-overlay h1{
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero-overlay p{
+    font-size: 18px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.btn{
+    display: inline-block;
+    background: #6b705c;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.btn:hover{
+    background: #cb997e;
+    transform: scale(1.05);
+}
+
+/* =========================
+   CONTENT
+========================= */
+.content{
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* =========================
+   PROFILE
+========================= */
+.profile-hero{
+    text-align: center;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.profile-hero h2{
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.profile-card{
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.profile-card:hover{
+    transform: translateY(-4px);
+}
+
+.profile-card h3{
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.profile-card p,
+.profile-card li{
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.profile-card ol{
+    padding-left: 20px;
+}
+
+/* =========================
+   FLYER
+========================= */
+.flyer-preview{
+    text-align: center;
+    margin-top: 30px;
+}
+
+.flyer-preview img{
+    width: 350px;
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   GALERI
+========================= */
+.gallery{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card-galeri{
+    width: 300px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card-galeri:hover{
+    transform: translateY(-5px);
+}
+
+.card-galeri img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-galeri h3{
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.card-galeri p{
+    padding: 0 15px 20px;
+    text-align: center;
+}
+
+/* =========================
+   DOWNLOAD
+========================= */
+.download-section{
+    text-align: center;
+    padding: 40px;
+    background: white;
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer{
+    background: var(--dark);
+    color: white;
+    margin-top: 40px;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 25px;
+}
+
+.footer-box{
+    width: 280px;
+}
+
+.footer-box h2,
+.footer-box h3{
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.footer-box p{
+    font-size: 14px;
+}
+
+.map iframe{
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    border: none;
+}
+
+.footer-bottom{
+    text-align: center;
+    padding: 15px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    font-size: 13px;
+    color: #ccc;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+.hero,
+.card-galeri,
+.content{
+    animation: fadeIn 0.7s ease-in;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   RESPONSIVE HP
+========================= */
+@media(max-width: 768px){
+
+    /* HEADER ATAS */
+    .header-top{
+        justify-content: flex-start;
+        padding: 10px 15px;
+    }
+
+    .header-logo{
+        width: 45px;
+        height: 45px;
+        max-width: 45px;
+        max-height: 45px;
+    }
+
+    .header-text h1{
+        font-size: 16px;
+    }
+
+    .header-text p{
+        font-size: 11px;
+    }
+
+    /* HAMBURGER TAMPIL */
+    .hamburger{
+        display: block;
+    }
+
+    /* NAV: hamburger di kanan */
+    .header-nav{
+        justify-content: flex-end;
+        padding: 6px 15px;
+    }
+
+    /* MENU TERSEMBUNYI */
+    .nav-menu{
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 48px;
+        right: 10px;
+        background: rgb(90, 95, 50);
+        padding: 15px;
+        border-radius: 10px;
+        width: 180px;
+        z-index: 999;
+    }
+
+    /* SAAT MENU DIBUKA */
+    .nav-menu.active{
+        display: flex;
+    }
+
+    .nav-menu a{
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+
+    /* HERO */
+    .hero{
+        height: 40vh;
+    }
+
+    .hero-overlay h1{
+        font-size: 28px;
+    }
+
+    .hero-overlay p{
+        font-size: 15px;
+    }
+
+    /* MAIN */
+    main{
+        padding: 15px;
+    }
+
+    /* GALERI */
+    .card-galeri{
+        width: 95%;
+    }
+
+    /* FLYER */
+    .flyer-preview img{
+        width: 90%;
+    }
+
+    /* FOOTER */
+    .footer-container{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+}

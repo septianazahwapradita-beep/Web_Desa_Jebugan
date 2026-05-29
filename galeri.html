@@ -1,0 +1,95 @@
+<!-- HALAMAN GALERI -->
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Desa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+
+    <!-- BARIS ATAS: logo + nama desa -->
+    <div class="header-top">
+        <img src="gambar/logo.png" alt="Logo Desa" class="header-logo">
+        <div class="header-text">
+            <h1>Website Desa Jebugan</h1>
+            <p>Sistem Informasi Desa</p>
+        </div>
+    </div>
+
+    <!-- BARIS BAWAH: navigasi kanan -->
+    <nav class="header-nav">
+        <div class="hamburger" onclick="toggleMenu()">&#8942;</div>
+        <div class="nav-menu" id="navMenu">
+            <a href="index.html">Home</a>
+            <a href="profil.html">Profil</a>
+            <a href="galeri.html">Galeri</a>
+            <a href="unduhan.html">Unduhan</a>
+        </div>
+    </nav>
+
+</header>
+<main>
+
+    <h2 style="text-align: center; margin-bottom: 30px;">Galeri Kegiatan Desa</h2>
+
+    <section class="gallery">
+
+        <div class="card-galeri">
+            <img src="gambar/foto 1.jpeg" alt="foto1">
+            <h3>Kegiatan Posyandu Desa Jebugan</h3>
+        </div>
+
+        <div class="card-galeri">
+            <img src="gambar/foto5.jpg" alt="foto5">
+            <h3>Kegiatan Rembug Stunting</h3>
+        </div>
+
+        <div class="card-galeri">
+            <img src="gambar/foto6.jpeg" alt="foto6">
+            <h3>Kegiatan Ahad Pagi</h3>
+        </div>
+
+        <div class="card-galeri">
+            <img src="gambar/foto8.jpeg" alt="foto8">
+            <h3>Kegiatan Tirakatan</h3>
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-box">
+            <h2>Website Desa Jebugan</h2>
+            <p>Website resmi untuk informasi kegiatan, layanan, dan dokumentasi Desa Jebugan.</p>
+        </div>
+        <div class="footer-box">
+            <h3>Kontak</h3>
+            <p>📞 0272-32753</p>
+            <p>✉️ desajebugan@gmail.com</p>
+            <p>📍 Klaten Utara, Klaten</p>
+        </div>
+        <div class="footer-box map">
+            <h3>Lokasi Desa</h3>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.9518179812844!2d110.5992687!3d-7.688320199999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a43eb95555555%3A0xf229d75f09731c7a!2sKantor%20Desa%20Jebugan!5e0!3m2!1sid!2sid!4v1779686008525!5m2!1sid!2sid"
+                width="100%" height="200" style="border:0;" loading="lazy">
+            </iframe>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 Desa Jebugan • Pelayanan untuk masyarakat</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
